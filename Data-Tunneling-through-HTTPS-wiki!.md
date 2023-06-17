@@ -18,7 +18,10 @@ RabbitMQ is a widely used open-source message broker that helps in scaling the a
 
 RabbitMQ works as an intermediary platform that ensures the message is delivered to the right destination. In this article, you will learn about RabbitMQ, its basic terminologies, and how to message through RabbitMQ. You will also go through the steps to create a Python program to send messages through RabbitMQ Queue.
 
+see https://www.rabbitmq.com/
 # **MongoDB**
 MongoDB is an open source [NoSQL](https://www.techtarget.com/searchdatamanagement/definition/NoSQL-Not-Only-SQL) database management program. NoSQL (Not only SQL) is used as an alternative to traditional relational databases. NoSQL databases are quite useful for working with large sets of distributed data. MongoDB is a tool that can manage document-oriented information, store or retrieve information.
 
 MongoDB is used for high-volume data storage, helping organizations store large amounts of data while still performing rapidly. Organizations also use MongoDB for its ad-hoc queries, indexing, [load balancing](https://www.techtarget.com/searchnetworking/definition/load-balancing), aggregation, server-side JavaScript execution and other features.
+
+see https://www.mongodb.com/
