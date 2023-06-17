@@ -1,4 +1,3 @@
-Welcome to the Data-Tunneling-through-HTTPS wiki!
 
 # **What is tunneling?**
 
